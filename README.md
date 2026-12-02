@@ -66,8 +66,7 @@ motto:      "Code. Learn. Build. Repeat."
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=An256122006&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=An256122006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
+  <img src="https://raw.githubusercontent.com/An256122006/An256122006/main/metrics.svg" alt="metrics" width="100%"/>
 </p>
 
 <p align="center">
@@ -109,22 +108,6 @@ motto:      "Code. Learn. Build. Repeat."
 -->
 
 <br/>
-
-<!-- ===================== TROPHIES ===================== -->
-<h2 align="center">🏆 Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=An256122006&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies"/>
-</p>
-
-<br/>
-
-<!-- ===================== ACTIVITY ===================== -->
-<h2 align="center">📈 Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=An256122006&theme=tokyo-night&hide_border=true&area=true" alt="activity graph"/>
-</p>
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
