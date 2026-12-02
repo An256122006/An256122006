@@ -14,7 +14,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=An256122006&label=Profile+Views&color=0e75b6&style=flat-square" alt="views"/>
   <img src="https://img.shields.io/github/followers/An256122006?style=flat-square&logo=github&color=00c2ff" alt="followers"/>
-  <img src="https://img.shields.io/github/stars/An256122006?style=flat-square&logo=github&color=ffd000&label=total%20stars" alt="stars"/>
 </p>
 
 <br/>
@@ -63,14 +62,28 @@ motto:      "Code. Learn. Build. Repeat."
 <br/>
 
 <!-- ===================== STATS ===================== -->
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">📊 Coding Activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/An256122006/An256122006/main/metrics.svg" alt="metrics" width="100%"/>
+  <a href="https://github.com/An256122006"><img src="https://img.shields.io/github/followers/An256122006?label=Followers&style=for-the-badge&logo=github&color=00c2ff&labelColor=0d1117" alt="followers"/></a>
+  <a href="https://github.com/An256122006?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20All-6e40c9?style=for-the-badge&logo=github&labelColor=0d1117" alt="repos"/></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=An256122006&theme=tokyonight&hide_border=true" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=An256122006&theme=tokyonight&hide_border=true&background=0D1117" alt="streak"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/00c2ff/An256122006" alt="contribution chart" width="90%"/>
+</p>
+
+<h3 align="center">🌱 Currently Learning</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="spring boot"/>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="android"/>
+  <img src="https://img.shields.io/badge/System%20Design-6e40c9?style=for-the-badge" alt="system design"/>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-00c2ff?style=for-the-badge" alt="clean architecture"/>
 </p>
 
 <br/>
@@ -100,12 +113,6 @@ motto:      "Code. Learn. Build. Repeat."
     </td>
   </tr>
 </table>
-
-<!-- Tip: pin repos automatically with cards, e.g.
-<a href="https://github.com/An256122006/REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=An256122006&repo=REPO_NAME&theme=tokyonight&hide_border=true"/>
-</a>
--->
 
 <br/>
 
